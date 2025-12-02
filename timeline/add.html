@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新規履歴の追加 - 問い合わせ・対応履歴</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>新規履歴の追加</h1>
+        <div id="user-info">
+            <span id="display-username"></span>
+            <button id="logout-button">ログアウト</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <form id="add-form">
+            <label for="case-title">案件タイトル</label>
+            <input type="text" id="case-title" placeholder="案件タイトル" required>
+            <label for="case-date">日付</label>
+            <input type="date" id="case-date" required>
+            <label for="case-partner">相手</label>
+            <input type="text" id="case-partner" placeholder="相手" required>
+            <label for="case-summary">概要</label>
+            <textarea id="case-summary" placeholder="概要" required></textarea>
+            <label for="case-details">対応内容</label>
+            <textarea id="case-details" placeholder="対応内容" required></textarea>
+            <label for="case-status">ステータス</label>
+            <select id="case-status" required>
+                <option value="新規">新規</option>
+                <option value="対応中">対応中</option>
+                <option value="完了">完了</option>
+                <option value="保留">保留</option>
+            </select>
+            <button type="submit">追加</button>
+        </form>
+        <a href="search.html">検索画面に戻る</a>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
