@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>問い合わせ・対応履歴</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>問い合わせ・対応履歴</h1>
+        <div id="user-info">
+            <span id="display-username"></span>
+            <button id="logout-button">ログアウト</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="form-container">
+            <h2>新規履歴の追加</h2>
+            <form id="timeline-form">
+                <input type="text" id="case-title" placeholder="案件タイトル" required>
+                <input type="date" id="case-date" required>
+                <input type="text" id="case-partner" placeholder="相手" required>
+                <textarea id="case-summary" placeholder="概要" required></textarea>
+                <textarea id="case-details" placeholder="対応内容" required></textarea>
+                <select id="case-status" required>
+                    <option value="新規">新規</option>
+                    <option value="対応中">対応中</option>
+                    <option value="完了">完了</option>
+                    <option value="保留">保留</option>
+                </select>
+                <button type="submit">追加</button>
+            </form>
+        </div>
+
+        <div class="search-container">
+            <h2>検索・絞り込み</h2>
+            <input type="text" id="search-keyword" placeholder="キーワードで検索">
+            <input type="text" id="filter-partner" placeholder="相手で絞り込み">
+            <select id="filter-status">
+                <option value="">ステータスで絞り込み</option>
+                <option value="新規">新規</option>
+                <option value="対応中">対応中</option>
+                <option value="完了">完了</option>
+                <option value="保留">保留</option>
+            </select>
+        </div>
+
+        <div id="timeline-container">
+            <h2>タイムライン</h2>
+            <!-- ここに履歴が表示されます -->
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
