@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>履歴検索 - 問い合わせ・対応履歴</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>履歴検索</h1>
+        <div id="user-info">
+            <span id="display-username"></span>
+            <button id="logout-button">ログアウト</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="search-container">
+            <h2>検索・絞り込み</h2>
+            <input type="text" id="search-keyword" placeholder="キーワードで検索">
+            <input type="text" id="filter-partner" placeholder="相手で絞り込み">
+            <select id="filter-status">
+                <option value="">ステータスで絞り込み</option>
+                <option value="新規">新規</option>
+                <option value="対応中">対応中</option>
+                <option value="完了">完了</option>
+                <option value="保留">保留</option>
+            </select>
+            <button id="search-button">検索</button>
+        </div>
+
+        <a href="add.html" class="button">新規履歴の追加</a>
+
+        <div id="results-container">
+            <h2>検索結果</h2>
+            <table id="results-table">
+                <thead>
+                    <tr>
+                        <th>案件タイトル</th>
+                        <th>日付</th>
+                        <th>相手</th>
+                        <th>ステータス</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- ここに検索結果が表示されます -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
