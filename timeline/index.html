@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>問い合わせ対応履歴</title>
+  <link href="https://fonts.googleapis.com/css?family=Noto+Sans+JP" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>問い合わせ対応履歴</h1>
+
+  <form id="history-form">
+    <label for="date">日付:</label>
+    <input type="date" id="date" required>
+
+    <label for="counterpart">相手:</label>
+    <input type="text" id="counterpart" required>
+
+    <label for="summary">概要:</label>
+    <textarea id="summary" rows="3" required></textarea>
+
+    <label for="response">対応:</label>
+    <textarea id="response" rows="3" required></textarea>
+
+    <button type="submit">記録する</button>
+  </form>
+
+  <hr>
+
+  <h2>履歴</h2>
+  <div id="timeline-container">
+    <!-- 履歴はここに表示されます -->
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
